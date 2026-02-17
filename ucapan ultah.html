@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Fitriana Bahar ✨</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="kartu ucapan.css" />
+  </head>
+
+  <body>
+    <!-- LOGIN -->
+    <div class="card" id="loginBox">
+      <h2>🔐 Private Message</h2>
+      <p>Masukkan namamu untuk membuka pesan ✨</p>
+      <input type="text" id="password" placeholder="Tulis namamu..." />
+      <button onclick="checkLogin()">Masuk</button>
+      <p id="error" class="error"></p>
+    </div>
+
+    <!-- UCAPAN -->
+    <div class="card hidden" id="birthdayBox">
+      <img src="pipit.png.PNG" alt="Foto Fitriana" />
+      <h1>Happy Birthday Fitriana Bahar ✨</h1>
+      <p class="message" id="typedText"></p>
+    </div>
+
+    <!-- Musik -->
+    <audio id="music" src="lagu ucapan.mp3.mpeg"></audio>
+
+    <!-- JS -->
+    <script src="kartu ucapan.js"></script>
+  </body>
+</html>

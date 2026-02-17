@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a60, #ff758c);
+  color: white;
+}
+
+/* Card */
+.card {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  transition: 0.8s;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  text-align: center;
+  transition: 0.3s;
+}
+
+input:focus {
+  box-shadow: 0 0 15px #ff7eb3;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(45deg, #ff758c, #ff7eb3);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid rgba(255, 255, 255, 0.5);
+}
+
+.message {
+  margin-top: 15px;
+  line-height: 1.6;
+  font-size: 14px;
+  min-height: 120px;
+}
+
+.error {
+  color: #ffb3b3;
+  margin-top: 10px;
+}
